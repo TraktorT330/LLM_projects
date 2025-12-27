@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HuggingFace / ML caches
+.hf_cache/
+**/.hf_cache/
+
+# Model caches
+models/
+**/models/
+
+*_keys.txt

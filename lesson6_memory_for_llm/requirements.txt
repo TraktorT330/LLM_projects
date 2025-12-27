@@ -1,0 +1,16 @@
+aiogram==3.22.0
+
+python-dotenv==1.2.1
+
+langchain==1.0.1
+
+langchain_core==1.0.1
+
+langchain-openai==1.0.1
+
+pydantic==2.7.4
+
+docling==2.59.0
+
+langchain-community==0.4.1
+
